@@ -116,6 +116,7 @@ If you're a developer looking for examples/libraries for you to look at that mak
 | [VTSFloat_Meow](https://fushoufish.github.io/VTSFloat_Meow/) | [Fushoufish-咕噜灵波](https://github.com/fushoufish) | App | A lightweight Windows desktop overlay for VTube Studio. |
 | [ARVTubeLink](https://github.com/Kalyn-Voris/ARVTubeLink) | [Kalyn-Voris](https://github.com/Kalyn-Voris) | App | A native Android face tracking app that streams AR Engine blendshape and head pose data to VTube Studio over the WebSocket API, with automatic per-model parameter adaptation. |
 | [OverlayCast Emoji Rain](https://overlaycast.com/create/emoji-rain) | [OverlayCast](https://overlaycast.com/) | App | A browser-source overlay that drops a chosen emoji or picture onto your model inside VTube Studio whenever viewers send it in YouTube, Twitch or Kick chat. It runs as an OBS browser source on the same PC (no install); you click Allow in VTube Studio once. Part of OverlayCast, a paid stream-overlay service with a 30-day free trial. |
+| [vtubestudio-go](https://github.com/tarou5511/vtubestudio-go) | [tarou5511](https://github.com/tarou5511) | Library | A Go library for interacting with the VTube Studio API, including events and automatic reconnection. Comes with a fake server for testing plugins without VTube Studio. |
 
 # Event API
 
