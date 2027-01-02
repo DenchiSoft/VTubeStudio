@@ -117,6 +117,7 @@ If you're a developer looking for examples/libraries for you to look at that mak
 | [ARVTubeLink](https://github.com/Kalyn-Voris/ARVTubeLink) | [Kalyn-Voris](https://github.com/Kalyn-Voris) | App | A native Android face tracking app that streams AR Engine blendshape and head pose data to VTube Studio over the WebSocket API, with automatic per-model parameter adaptation. |
 | [OverlayCast Emoji Rain](https://overlaycast.com/create/emoji-rain) | [OverlayCast](https://overlaycast.com/) | App | A browser-source overlay that drops a chosen emoji or picture onto your model inside VTube Studio whenever viewers send it in YouTube, Twitch or Kick chat. It runs as an OBS browser source on the same PC (no install); you click Allow in VTube Studio once. Part of OverlayCast, a paid stream-overlay service with a 30-day free trial. |
 | [vtubestudio-go](https://github.com/tarou5511/vtubestudio-go) | [tarou5511](https://github.com/tarou5511) | Library | A Go library for interacting with the VTube Studio API, including events and automatic reconnection. Comes with a fake server for testing plugins without VTube Studio. |
+| [FaceSyncCam](https://vevebldr.itch.io/facesynccam) | [vevebldr](https://vevebldr.itch.io/) | App | A Windows app that uses your webcam to toggle existing Live2D expressions when you puff your cheeks or stick out your tongue. It saves bindings per model. Paid, with a free demo. |
 
 # Event API
 
